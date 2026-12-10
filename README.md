@@ -1,2 +1,0 @@
-# Asri
-Tugas uas (NUSAPASS) 
